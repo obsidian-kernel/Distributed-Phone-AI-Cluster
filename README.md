@@ -1,6 +1,6 @@
 # Distributed Phone AI Cluster: A Case Study in Edge Computing
 
-**Project Repository:** [github.com/obsidian-kernel/Distributed-Phone-AI-Cluster](https://github.com/obsidian-kernel/Distributed-Phone-AI-Cluster.git)
+**Project Repository:** https://github.com/AnishIdhayan-1412/Distributed-Phone-AI-Cluster.git
 
 ---
 
@@ -441,9 +441,9 @@ curl "https://your-tunnel.trycloudflare.com/ask?q=Hello"
 
 ---
 
-**Author:** Anish  
-**GitHub:** [@obsidian-kernel](https://github.com/obsidian-kernel)  
-**Project Link:** [Distributed-Phone-AI-Cluster](https://github.com/obsidian-kernel/Distributed-Phone-AI-Cluster.git)  
+**Author:** Anish Idhayan I
+**GitHub:** [@obsidian-kernel](https://github.com/AnishIdhayan-1412/)  
+**Project Link:** [Distributed-Phone-AI-Cluster](https://github.com/AnishIdhayan-1412/Distributed-Phone-AI-Cluster.git)  
 **License:** MIT
 
 ---
